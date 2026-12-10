@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Yuki Kondo 👋
 
-<!--
-**yuk1-kondo/yuk1-kondo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small, practical tools around **local AI**, **creative coding**, and **accessibility** — software that respects privacy by keeping data on the device.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Local / private AI** — tools that run fully on-device, so sensitive information never leaves the machine
+- **Creative coding** — interactive p5.js / WebGL pieces, camera- and gesture-controlled instruments
+- **Accessibility** — captioning and comprehension support for deaf and hard-of-hearing users
+- **OSS contributions** — mainly Japanese localization: 240+ pull requests submitted, 54 merged (as of Dec 2026)
+
+## Featured projects
+
+- **[jp-asr-mask](https://github.com/yuk1-kondo/jp-asr-mask)** — Fully local Japanese speech transcription + personal-information masking CLI (Whisper-based, no cloud)
+- **[understand-me](https://github.com/yuk1-kondo/understand-me)** — Live captions with teach-back comprehension checks for Even Realities G2 smart glasses
+- **[codex-maintainer-kit](https://github.com/yuk1-kondo/codex-maintainer-kit)** — Triage automation kit for OSS maintainers (CLI + GitHub Action)
+- **[GlyphToys-Glypheyes](https://github.com/yuk1-kondo/GlyphToys-Glypheyes)** — Glyph Matrix apps for Nothing Phone (★8)
+
+## Elsewhere
+
+- Portfolio: https://yukknd.dev
+- X: [@yuk_knd](https://x.com/yuk_knd)
+- Qiita: [@YUK_KND](https://qiita.com/YUK_KND)
